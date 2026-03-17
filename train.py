@@ -55,6 +55,5 @@ print(f"Generated explanation for node {node_index}")
 print(f"Edge mask shape: {explanation.edge_mask.shape}")
 print(f"Node feature mask shape: {explanation.node_mask.shape}")
 
-# Optional: Visualize the subgraph
 explanation.visualize_graph(path="subgraph_explanation.png")
 explanation.visualize_feature_importance(path="feature_importance.png", top_k=10)
