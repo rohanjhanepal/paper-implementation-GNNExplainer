@@ -1,0 +1,6 @@
+torch
+torch-geometric
+matplotlib
+networkx
+scipy
+pandas
