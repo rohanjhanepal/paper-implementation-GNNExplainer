@@ -92,5 +92,3 @@ If you use this implementation, please cite:
 ```
 
 ---
-
-> This README is intentionally concise, with a paper-driven context and practical instructions for readers, matching the request for a well-documented implementation summary.
